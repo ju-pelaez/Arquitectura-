@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Cotización Morelia – Peláez Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  :root { --dark:#16171c; --cream:#f5f2ea; --ink:#17181d; --org:#ff5a1f; --mut:#6c6c70; --line:#17181d; }
+  body { margin:0; font-family:'Instrument Sans','Inter',Arial,sans-serif; color:var(--ink); font-size:9.6pt; line-height:1.4; }
+  .page { width:210mm; height:297mm; overflow:hidden; padding:15mm 16mm 14mm; position:relative; background:var(--cream); page-break-after:always; }
+  .page:last-child { page-break-after:auto; }
+  .page.dark { background:var(--dark); color:#f5f2ea; }
+  .logo { font-family:'Bricolage Grotesque','Inter Display',sans-serif; font-weight:800; font-size:13pt; letter-spacing:-.01em; }
+  .logo i { color:var(--org); font-style:normal; }
+  h1,h2,h3,.big,.price { font-family:'Bricolage Grotesque','Inter Display',sans-serif; font-weight:800; letter-spacing:-.025em; margin:0; }
+  .kick { color:var(--org); font-weight:600; font-size:9pt; margin-bottom:3mm; }
+  h2.t { font-size:26pt; line-height:1.02; margin-bottom:4mm; }
+  .lead { color:var(--mut); max-width:135mm; margin:0 0 7mm; font-size:10pt; }
+  .dark .lead { color:#b9b9bd; }
+  .item { border-top:1.2px solid var(--line); padding:4mm 0 4mm; display:flex; justify-content:space-between; gap:8mm; }
+  .item .l { flex:1; }
+  .item h3 { font-size:12.5pt; margin-bottom:1mm; }
+  .item .d { color:var(--mut); margin-bottom:2mm; }
+  .item ul { list-style:none; padding:0; margin:0; columns:2; column-gap:6mm; }
+  .item li { margin-bottom:1mm; padding-left:4mm; position:relative; break-inside:avoid; }
+  .item li:before { content:""; position:absolute; left:0; top:1.6mm; width:1.7mm; height:1.7mm; background:var(--org); }
+  .item .r { text-align:right; min-width:38mm; font-size:8pt; color:var(--mut); }
+  .item .r .price { font-size:17pt; color:var(--ink); display:block; line-height:1.1; }
+  .item .r.inc { color:var(--org); font-weight:600; font-size:9pt; }
+  .box { background:var(--dark); color:#f5f2ea; padding:6mm 7mm; margin-top:5mm; display:flex; justify-content:space-between; align-items:center; }
+  .box .k { font-size:8.5pt; color:#b9b9bd; }
+  .box .price { font-size:28pt; color:#fff; }
+  .box .o { color:var(--org); }
+  .box small { display:block; color:#b9b9bd; text-align:right; }
+  .note { color:var(--mut); font-size:8.3pt; margin-top:3mm; }
+  .foot { position:absolute; bottom:8mm; left:16mm; right:16mm; display:flex; justify-content:space-between; font-size:8pt; color:var(--mut); }
+  .dark .foot { color:#8b8b90; }
+  .cover-title { font-family:'Bricolage Grotesque','Inter Display',sans-serif; font-weight:800; font-size:40pt; line-height:.98; letter-spacing:-.035em; }
+  .cover-title em { color:var(--org); font-style:normal; }
+  .opt { border:1px solid #3a3b42; border-radius:3mm; padding:5mm 6mm; margin-bottom:3.5mm; display:flex; justify-content:space-between; align-items:center; }
+  .opt b { font-family:'Bricolage Grotesque',sans-serif; font-size:13pt; display:block; }
+  .opt span { color:#b9b9bd; font-size:9pt; }
+  .opt .price { font-size:19pt; color:#fff; }
+  .opt.hl { border-color:var(--org); }
+  .rows .row { display:flex; justify-content:space-between; border-bottom:1px solid #d9d4c8; padding:2.1mm 0; }
+  .rows .row b { font-weight:600; }
+  .rows .row span:first-child small { display:block; color:var(--mut); font-size:8.3pt; }
+  .rows .row .v { font-weight:700; text-align:right; white-space:nowrap; padding-left:5mm; }
+  .grid2 { display:flex; gap:8mm; }
+  .grid2 > div { flex:1; }
+  h3.s { font-size:14pt; margin:5mm 0 2mm; }
+  .call { border-left:3px solid var(--org); background:#ece7da; padding:3.5mm 5mm; margin:4mm 0; }
+  .sign { display:flex; gap:12mm; margin-top:10mm; }
+  .sign div { flex:1; border-top:1px solid var(--ink); padding-top:2mm; font-size:8.5pt; color:var(--mut); }
+</style>
+</head>
+<body>
+
+<!-- PORTADA -->
+<section class="page dark">
+  <div class="logo">Peláez<i>.</i>Studio</div>
+  <div style="position:absolute; top:70mm; left:16mm; right:16mm;">
+    <div class="kick">Cotización Nº PS-003 · para el Arq. Eduardo</div>
+    <div class="cover-title">Morelia,<br>antes y <em>después.</em></div>
+    <p class="lead" style="margin-top:6mm">Un video cinematográfico y los renders del proyecto, construidos con el material real de la obra: sus fotos, sus planos y sus medidas. Dirección, animación, color y sonido, todo en un solo equipo.</p>
+  </div>
+  <div style="position:absolute; bottom:44mm; left:16mm; right:16mm;">
+    <div class="opt hl"><div><b>Video cinematográfico + renders del proyecto</b><span>Vertical 9:16 para Instagram · Horizontal 16:9 para presentar a clientes</span></div><div class="price">$500.000</div></div>
+    <div style="display:flex; gap:10mm; margin-top:6mm; color:#b9b9bd; font-size:9pt;">
+      <div><b style="color:#fff">40 s</b><br>de video</div>
+      <div><b style="color:#fff">2 formatos</b><br>de entrega</div>
+      <div><b style="color:#fff">7 a 10 días</b><br>hábiles</div>
+      <div><b style="color:#fff">2 rondas</b><br>de ajustes</div>
+    </div>
+  </div>
+  <div class="foot" style="bottom:12mm; border-top:1px solid #3a3b42; padding-top:4mm"><span>Programadores con certificación profesional de Meta</span><span>Florencia, Caquetá · 17 de diciembre de 2026</span></div>
+</section>
+
+<!-- QUÉ LLEVA -->
+<section class="page">
+  <div class="kick">Lo que lleva</div>
+  <h2 class="t">Cada plano,<br>pensado y construido.</h2>
+  <p class="lead">No es una presentación con música. Es una pieza dirigida, con estructura técnica, animación y postproducción profesional, fiel a la obra tal como quedó.</p>
+
+  <div class="item"><div class="l"><h3>Dirección y guion técnico</h3>
+    <ul><li>Storyboard por escenas</li><li>Guion y textos en pantalla</li><li>Estructura: antes, intervención, resultado</li><li>Aprobación antes de producir</li></ul></div></div>
+
+  <div class="item"><div class="l"><h3>Alineación y composición de tomas</h3>
+    <ul><li>Fotos antes/después alineadas por perspectiva y escala</li><li>Puntos de referencia arquitectónicos</li><li>Recorte y encuadre coherentes</li><li>Corrección de lente y horizonte</li></ul></div></div>
+
+  <div class="item"><div class="l"><h3>Transiciones antes/después animadas</h3>
+    <ul><li>Revelado dirigido por elemento (fachada, accesos, interior)</li><li>Cambio de estado sin saltos de imagen</li><li>Movimiento de cámara con profundidad sobre las fotos</li><li>Ritmo sincronizado con la música</li></ul></div></div>
+
+  <div class="item"><div class="l"><h3>Motion graphics y planos animados</h3>
+    <ul><li>Rotulación animada: nombre, ubicación, datos clave</li><li>Planos integrados con trazado animado</li><li>Acotaciones y medidas en pantalla</li><li>Tipografía y paleta de color consistentes</li></ul></div></div>
+
+  <div class="item"><div class="l"><h3>Renders arquitectónicos del proyecto</h3>
+    <ul><li>Modelado a partir de planos y medidas</li><li>Materiales e iluminación fieles a la obra</li><li>Contrastados con las fotos reales</li><li>En el video y como imágenes sueltas en alta calidad</li></ul></div></div>
+
+  <div class="item"><div class="l"><h3>Postproducción y sonido</h3>
+    <ul><li>Gradación y corrección de color</li><li>Voz en off y música de fondo</li><li>Mezcla y masterización de audio</li><li>Exportación optimizada por plataforma</li></ul></div></div>
+
+  <div class="foot"><span>Peláez Studio · Cotización PS-003</span><span>2</span></div>
+</section>
+
+<!-- PROCESO Y CONDICIONES -->
+<section class="page">
+  <div class="kick">Proceso y condiciones</div>
+  <h2 class="t">Claridad desde<br>el primer día.</h2>
+
+  <h3 class="s" style="margin-top:6mm">Cómo lo hacemos</h3>
+  <div class="rows">
+    <div class="row"><span>1. Recepción y clasificación del material</span><span class="v">día 1</span></div>
+    <div class="row"><span>2. Storyboard y guion, para tu aprobación</span><span class="v">días 2 a 3</span></div>
+    <div class="row"><span>3. Renders y animación de planos</span><span class="v">días 3 a 7</span></div>
+    <div class="row"><span>4. Montaje, color, voz y sonido</span><span class="v">días 6 a 9</span></div>
+    <div class="row"><span>5. Revisión contigo y entrega en 2 formatos</span><span class="v">día 10</span></div>
+  </div>
+
+  <h3 class="s">Material que necesito de ti</h3>
+  <div class="rows">
+    <div class="row"><span>Fotos del proceso (inicio hasta hoy) y del antes</span><span class="v">archivo original</span></div>
+    <div class="row"><span>Planos del proyecto</span><span class="v">PDF o CAD</span></div>
+    <div class="row"><span>Nombre, ubicación y año de la obra</span><span class="v">texto corto</span></div>
+  </div>
+  <p class="note">Envía las fotos por Drive o como documento, no como imagen normal de WhatsApp, para no perder calidad.</p>
+
+  <h3 class="s">Inversión y condiciones</h3>
+  <div class="box" style="margin-top:2mm"><div><div class="k">Video y renders de Morelia</div><div class="price">$500.000</div></div><small>50 % para comenzar · $250.000<br>50 % al entregar · $250.000</small></div>
+  <div class="rows" style="margin-top:3mm">
+    <div class="row"><span>Ajustes incluidos</span><span class="v">2 rondas</span></div>
+    <div class="row"><span>Garantía sobre errores de lo entregado</span><span class="v">30 días</span></div>
+    <div class="row"><span>Vigencia de esta cotización</span><span class="v">hasta el 31 de enero de 2027</span></div>
+  </div>
+  <p class="note">Precio en pesos colombianos, antes de impuestos si aplican. Las imágenes de tu obra siguen siendo tuyas; el material producido se entrega para tu uso y difusión.</p>
+
+  <h3 class="s">Aceptación</h3>
+  <div class="sign" style="margin-top:8mm"><div>Arq. Eduardo<br>Fecha:</div><div>Peláez Studio<br>Fecha:</div></div>
+
+  <div class="foot"><span>Peláez Studio · Cotización PS-003</span><span>3</span></div>
+</section>
+
+</body>
+</html>
