@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Propuesta PS-002 – Peláez Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  :root { --dark:#16171c; --cream:#f5f2ea; --ink:#17181d; --org:#ff5a1f; --mut:#6c6c70; --line:#17181d; }
+  body { margin:0; font-family:'Instrument Sans','Inter',Arial,sans-serif; color:var(--ink); font-size:9.6pt; line-height:1.4; }
+  .page { width:210mm; height:297mm; overflow:hidden; padding:15mm 16mm 14mm; position:relative; background:var(--cream); page-break-after:always; }
+  .page:last-child { page-break-after:auto; }
+  .page.dark { background:var(--dark); color:#f5f2ea; }
+  .logo { font-family:'Bricolage Grotesque','Inter Display',sans-serif; font-weight:800; font-size:13pt; letter-spacing:-.01em; }
+  .logo i { color:var(--org); font-style:normal; }
+  h1,h2,h3,.big,.price { font-family:'Bricolage Grotesque','Inter Display',sans-serif; font-weight:800; letter-spacing:-.025em; margin:0; }
+  .kick { color:var(--org); font-weight:600; font-size:9pt; margin-bottom:3mm; }
+  h2.t { font-size:26pt; line-height:1.02; margin-bottom:4mm; }
+  .lead { color:var(--mut); max-width:135mm; margin:0 0 7mm; font-size:10pt; }
+  .dark .lead { color:#b9b9bd; }
+  .item { border-top:1.2px solid var(--line); padding:4mm 0 4mm; display:flex; justify-content:space-between; gap:8mm; }
+  .item .l { flex:1; }
+  .item h3 { font-size:12.5pt; margin-bottom:1mm; }
+  .item .d { color:var(--mut); margin-bottom:2mm; }
+  .item ul { list-style:none; padding:0; margin:0; columns:2; column-gap:6mm; }
+  .item li { margin-bottom:1mm; padding-left:4mm; position:relative; break-inside:avoid; }
+  .item li:before { content:""; position:absolute; left:0; top:1.6mm; width:1.7mm; height:1.7mm; background:var(--org); }
+  .item .r { text-align:right; min-width:38mm; font-size:8pt; color:var(--mut); }
+  .item .r .price { font-size:17pt; color:var(--ink); display:block; line-height:1.1; }
+  .item .r.inc { color:var(--org); font-weight:600; font-size:9pt; }
+  .box { background:var(--dark); color:#f5f2ea; padding:6mm 7mm; margin-top:5mm; display:flex; justify-content:space-between; align-items:center; }
+  .box .k { font-size:8.5pt; color:#b9b9bd; }
+  .box .price { font-size:28pt; color:#fff; }
+  .box .o { color:var(--org); }
+  .box small { display:block; color:#b9b9bd; text-align:right; }
+  .note { color:var(--mut); font-size:8.3pt; margin-top:3mm; }
+  .foot { position:absolute; bottom:8mm; left:16mm; right:16mm; display:flex; justify-content:space-between; font-size:8pt; color:var(--mut); }
+  .dark .foot { color:#8b8b90; }
+  .cover-title { font-family:'Bricolage Grotesque','Inter Display',sans-serif; font-weight:800; font-size:40pt; line-height:.98; letter-spacing:-.035em; }
+  .cover-title em { color:var(--org); font-style:normal; }
+  .opt { border:1px solid #3a3b42; border-radius:3mm; padding:5mm 6mm; margin-bottom:3.5mm; display:flex; justify-content:space-between; align-items:center; }
+  .opt b { font-family:'Bricolage Grotesque',sans-serif; font-size:13pt; display:block; }
+  .opt span { color:#b9b9bd; font-size:9pt; }
+  .opt .price { font-size:19pt; color:#fff; }
+  .opt.hl { border-color:var(--org); }
+  .rows .row { display:flex; justify-content:space-between; border-bottom:1px solid #d9d4c8; padding:2.1mm 0; }
+  .rows .row b { font-weight:600; }
+  .rows .row span:first-child small { display:block; color:var(--mut); font-size:8.3pt; }
+  .rows .row .v { font-weight:700; text-align:right; white-space:nowrap; padding-left:5mm; }
+  .grid2 { display:flex; gap:8mm; }
+  .grid2 > div { flex:1; }
+  h3.s { font-size:14pt; margin:5mm 0 2mm; }
+  .call { border-left:3px solid var(--org); background:#ece7da; padding:3.5mm 5mm; margin:4mm 0; }
+  .sign { display:flex; gap:12mm; margin-top:10mm; }
+  .sign div { flex:1; border-top:1px solid var(--ink); padding-top:2mm; font-size:8.5pt; color:var(--mut); }
+</style>
+</head>
+<body>
+
+<!-- PORTADA -->
+<section class="page dark">
+  <div class="logo">Peláez<i>.</i>Studio</div>
+  <div style="position:absolute; top:78mm; left:16mm; right:16mm;">
+    <div class="kick">Propuesta Nº PS-002</div>
+    <div class="cover-title">Tu obra,<br>contada para<br>que <em>venda.</em></div>
+    <p class="lead" style="margin-top:6mm">Video y renders del proyecto Morelia, más la identidad y la presencia digital completa de tu empresa de arquitectura. Un solo equipo, desde la idea hasta los clientes.</p>
+  </div>
+  <div style="position:absolute; bottom:44mm; left:16mm; right:16mm;">
+    <div class="kick" style="margin-bottom:4mm">Dos opciones, para ti, Arq. Eduardo</div>
+    <div class="opt"><div><b>1 · Video y renders de Morelia</b><span>Cinematográfico, vertical y horizontal</span></div><div class="price">$500.000</div></div>
+    <div class="opt"><div><b>2 · Presencia digital completa</b><span>Logo, redes, perfil Meta, web interactiva con mapa de obras</span></div><div class="price">$2.500.000</div></div>
+    <div class="opt hl"><div><b>1 + 2 · Todo junto</b><span>Un solo plan de trabajo, una sola línea visual</span></div><div class="price">$3.000.000</div></div>
+  </div>
+  <div class="foot" style="bottom:12mm; border-top:1px solid #3a3b42; padding-top:4mm"><span>Programadores con certificación profesional de Meta</span><span>Florencia, Caquetá · 17 de diciembre de 2026</span></div>
+</section>
+
+<!-- OPCIÓN 1 -->
+<section class="page">
+  <div class="kick">Opción 1 · Video y renders</div>
+  <h2 class="t">Morelia, antes<br>y después.</h2>
+  <p class="lead">Un video construido con el material real de la obra: las fotos del proceso, las imágenes del antes y los planos. La obra se muestra tal como quedó, sin inventar ni alterar elementos.</p>
+
+  <div class="item"><div class="l"><h3>Video cinematográfico · 40 segundos</h3><div class="d">La transformación del hospital, de principio a fin.</div>
+    <ul><li>Antes, intervención y resultado</li><li>Encuadres y escalas coherentes</li><li>Corrección de color y ritmo</li><li>Música de fondo</li><li>Nombre y ubicación en pantalla</li><li>Planos integrados al relato</li></ul></div><div class="r inc">Incluido</div></div>
+
+  <div class="item"><div class="l"><h3>Guion y voz en off</h3><div class="d">Para que el video se entienda y se recuerde.</div>
+    <ul><li>Estructura narrativa</li><li>Textos en pantalla</li><li>Narración</li><li>Aprobación antes de producir</li></ul></div><div class="r inc">Incluido</div></div>
+
+  <div class="item"><div class="l"><h3>Renders del proyecto</h3><div class="d">Vistas fieles a la obra construida.</div>
+    <ul><li>A partir de planos y medidas</li><li>Contrastados con fotos reales</li><li>También dentro del video</li><li>Imágenes sueltas en alta calidad</li></ul></div><div class="r inc">Incluido</div></div>
+
+  <div class="item"><div class="l"><h3>Dos formatos de entrega</h3><div class="d">Una pieza para cada uso.</div>
+    <ul><li>Vertical 9:16 · Instagram</li><li>Horizontal 16:9 · presentaciones a clientes</li></ul></div><div class="r inc">Incluido</div></div>
+
+  <div class="box"><div><div class="k">Inversión · Opción 1</div><div class="price">$500.000</div></div><small>50 % para comenzar · $250.000<br>50 % al entregar · $250.000<br>Entrega: 7 a 10 días hábiles</small></div>
+  <p class="note"><b>Material que necesito:</b> fotos del proceso (inicio hasta hoy) y del antes, como archivo original (Drive o documento, no imagen comprimida de WhatsApp); planos del proyecto; nombre, ubicación y año de la obra. Incluye 2 rondas de ajustes.</p>
+  <div class="call" style="margin-top:4mm"><b>Importante:</b> este valor corresponde únicamente al proyecto Morelia. Videos y renders para otros proyectos, o rehacer y editar material existente, se cotizan aparte según la cantidad de obras.</div>
+
+  <div class="foot"><span>Peláez Studio · Propuesta PS-002</span><span>2</span></div>
+</section>
+
+<!-- OPCIÓN 2 -->
+<section class="page">
+  <div class="kick">Opción 2 · Presencia digital completa</div>
+  <h2 class="t">Tu empresa lista<br>para que te encuentren.</h2>
+  <p class="lead">Hoy los clientes te buscan en el celular. Armamos desde cero la identidad, los perfiles y una web interactiva, organizados por tus líneas de proyecto: hospitalario, institucional, privados, apartamentos, remodelaciones y adecuaciones.</p>
+
+  <div class="item"><div class="l"><h3>Logo esencial</h3><div class="d">Una imagen limpia y profesional para toda tu marca.</div>
+    <ul><li>2 propuestas</li><li>2 rondas de ajustes</li><li>Colores y tipografías</li><li>Archivos para web e impresión</li></ul></div><div class="r">referencia desde<span class="price">$700.000</span></div></div>
+
+  <div class="item"><div class="l"><h3>Arranque digital</h3><div class="d">Todo tu negocio visible y ordenado, a tu nombre.</div>
+    <ul><li>Correo Gmail de la empresa</li><li>Portafolio comercial de Meta</li><li>Instagram y Facebook</li><li>WhatsApp Business y catálogo</li><li>Perfil de Empresa en Google</li><li>Accesos a tu nombre</li></ul></div><div class="r">referencia desde<span class="price">$450.000</span></div></div>
+
+  <div class="item"><div class="l"><h3>Página web de negocio</h3><div class="d">Tu trabajo explicado con claridad, diseñado primero para celular.</div>
+    <ul><li>Hasta 6 secciones</li><li>Mapa y contacto</li><li>Diseño a tu marca</li><li>SEO básico</li><li>Botón directo a WhatsApp</li><li>Una sección por línea de proyecto</li></ul></div><div class="r">referencia desde<span class="price">$1.800.000</span></div></div>
+
+  <div class="item"><div class="l"><h3>Funciones interactivas para arquitectura</h3><div class="d">Lo que hace que tu portafolio se recuerde.</div>
+    <ul><li>Mapa interactivo de obras</li><li>Ficha por proyecto con fotos</li><li>Comparador antes/después</li><li>Galerías por línea de proyecto</li></ul></div><div class="r inc">Incluido</div></div>
+
+  <div class="box"><div><div class="k">Inversión · Opción 2 <span style="opacity:.7">(referencia: $2.950.000 sin las funciones interactivas)</span></div><div class="price">$2.500.000</div></div><small>50 % para comenzar · $1.250.000<br>50 % al entregar · $1.250.000<br>Entrega: 3 a 4 semanas</small></div>
+  <p class="note">No incluye dominio ni hosting, que se pagan directamente al proveedor; los registramos a tu nombre. Contenido (fotos, planos, textos de cada obra) lo aportas tú; nosotros lo organizamos y lo cargamos.</p>
+
+  <div class="foot"><span>Peláez Studio · Propuesta PS-002</span><span>3</span></div>
+</section>
+
+<!-- OTROS SERVICIOS -->
+<section class="page">
+  <div class="kick">Otros servicios de Peláez Studio</div>
+  <h2 class="t">Lo que puede<br>servirte después.</h2>
+  <p class="lead">Marcas que se ven, se sienten y venden. Estas son las piezas de nuestro portafolio que más se ajustan a lo que buscas. Precios de referencia; el valor final se fija en una propuesta escrita.</p>
+
+  <div class="grid2">
+    <div>
+      <h3 class="s" style="margin-top:0">Marca</h3>
+      <div class="rows">
+        <div class="row"><span><b>Identidad de marca</b><small>Logo y variaciones, manual de marca, plantillas para redes, papelería, voz y mensajes</small></span><span class="v">desde $1.800.000</span></div>
+      </div>
+      <h3 class="s">Redes y publicidad</h3>
+      <div class="rows">
+        <div class="row"><span><b>Presencia</b><small>8 publicaciones y 8 historias, calendario, informe mensual</small></span><span class="v">desde $850.000 / mes</span></div>
+        <div class="row"><span><b>Crecimiento</b><small>12 publicaciones, 4 reels, hasta 2 campañas</small></span><span class="v">desde $1.600.000 / mes</span></div>
+        <div class="row"><span><b>Expansión</b><small>16 publicaciones, 8 reels, campañas y remarketing</small></span><span class="v">desde $2.900.000 / mes</span></div>
+        <div class="row"><span><b>Gestión de campañas en Meta Ads</b><small>Sin contenido de redes. La inversión se paga a Meta</small></span><span class="v">desde $600.000 / mes</span></div>
+      </div>
+    </div>
+    <div>
+      <h3 class="s" style="margin-top:0">Video y web</h3>
+      <div class="rows">
+        <div class="row"><span><b>Paquete de 4 videos cortos</b><small>Para anuncios y redes</small></span><span class="v">desde $600.000</span></div>
+        <div class="row"><span><b>Landing page</b><small>Una página para una campaña o servicio, con WhatsApp y medición</small></span><span class="v">desde $900.000</span></div>
+      </div>
+      <h3 class="s">Automatización</h3>
+      <div class="rows">
+        <div class="row"><span><b>Bot de WhatsApp</b><small>Responde preguntas frecuentes a toda hora y pasa al cliente a un asesor</small></span><span class="v">desde $1.800.000</span></div>
+        <div class="row"><span><b>Automatización puntual</b><small>Avisos, reportes y formularios conectados</small></span><span class="v">desde $700.000</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="call" style="margin-top:8mm"><b>Videos y renders de más proyectos:</b> si quieres que cada obra tenga su video y su render, hay que preparar el material de cada una y, si ya existen piezas, editarlas o rehacerlas. Ese trabajo se cotiza por proyecto, con un precio por volumen, una vez sepamos cuántas obras son.</div>
+
+  <div class="foot"><span>Peláez Studio · Propuesta PS-002</span><span>4</span></div>
+</section>
+
+<!-- CÓMO TRABAJAMOS -->
+<section class="page">
+  <div class="kick">Cómo trabajamos y condiciones</div>
+  <h2 class="t">Claridad desde<br>el primer día.</h2>
+
+  <h3 class="s" style="margin-top:6mm">Cómo trabajamos</h3>
+  <div class="rows">
+    <div class="row"><span>1. Escuchamos: reunión y diagnóstico</span><span class="v">sin costo</span></div>
+    <div class="row"><span>2. Propuesta con alcance, precio y fechas</span><span class="v">por escrito</span></div>
+    <div class="row"><span>3. Diseño y aprobación</span><span class="v">contigo</span></div>
+    <div class="row"><span>4. Construcción con avances visibles</span><span class="v">cada semana</span></div>
+    <div class="row"><span>5. Lanzamiento, capacitación y seguimiento</span><span class="v">incluido</span></div>
+  </div>
+  <p class="note">Tu tiempo es limitado, y lo respetamos: el trabajo se concentra en sesiones breves y programadas contigo; el resto del proceso lo gestionamos nosotros.</p>
+
+  <h3 class="s">Condiciones</h3>
+  <div class="rows">
+    <div class="row"><span>Forma de pago por proyecto</span><span class="v">50 % inicio · 50 % entrega</span></div>
+    <div class="row"><span>Garantía sobre errores de lo entregado</span><span class="v">30 días</span></div>
+    <div class="row"><span>Ajustes incluidos</span><span class="v">2 rondas por entregable</span></div>
+    <div class="row"><span>Vigencia de esta propuesta</span><span class="v">hasta el 31 de enero de 2027</span></div>
+  </div>
+  <p class="note">Precios en pesos colombianos, antes de impuestos si aplican. No incluyen dominio, hosting, licencias, comisiones de pasarelas, inversión publicitaria ni otros servicios de terceros. Las imágenes de tus obras siguen siendo tuyas; el material producido se entrega para tu uso y difusión.</p>
+
+  <h3 class="s">Aceptación</h3>
+  <p>Opción elegida: &nbsp; ☐ 1 · Video y renders ($500.000) &nbsp;&nbsp; ☐ 2 · Presencia digital ($2.500.000) &nbsp;&nbsp; ☐ 1 + 2 ($3.000.000)</p>
+  <div class="sign"><div>Arq. Eduardo<br>Fecha:</div><div>Peláez Studio<br>Fecha:</div></div>
+
+  <div style="position:absolute; left:16mm; right:16mm; bottom:22mm; background:var(--dark); color:#f5f2ea; padding:6mm 7mm;">
+    <div class="big" style="font-size:19pt">Cuéntanos tu idea. <span style="color:var(--org)">La volvemos real.</span></div>
+  </div>
+  <div class="foot"><span>Peláez Studio · Propuesta PS-002</span><span>5</span></div>
+</section>
+
+</body>
+</html>
